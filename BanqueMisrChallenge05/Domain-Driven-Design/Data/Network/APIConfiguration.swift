@@ -8,6 +8,7 @@
 import Foundation
 
 struct APIConfiguration {
-    static let apiKey = "e491b25f0db6d1e35955a8c7bb5cb33d"
+    /// Set in Config/Secrets.xcconfig and passed to the app through Info.plist.
+    static let apiKey = Bundle.main.object(forInfoDictionaryKey: "TMDB_API_KEY") as? String ?? ""
     static let baseURL = "https://api.themoviedb.org/3/"
 }

@@ -1,0 +1,5 @@
+// The TMDb API key is read from Config/Secrets.xcconfig, which Git ignores.
+// See Config/Secrets.example.xcconfig.
+TMDB_API_KEY =
+
+#include? "Secrets.xcconfig"
