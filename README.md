@@ -22,7 +22,15 @@ The project is organized into three main layers:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/banquemisr.challenge05.git
+   git clone https://github.com/MuhammedElsayedd/BanqueMisrChallenge05.git
+   cd BanqueMisrChallenge05
+   ```
+2. Create your local settings file:
+   ```bash
+   cp Config/Secrets.example.xcconfig Config/Secrets.xcconfig
+   ```
+3. Open `Config/Secrets.xcconfig` and add your own [TMDb API key](https://www.themoviedb.org/settings/api). Git ignores this file, so the key stays on your machine.
+4. Open `BanqueMisrChallenge05.xcodeproj` in Xcode and run the app. The unit tests run without a key.
 
 ## Screenshots
 <img width="359" alt="upComing" src="https://github.com/user-attachments/assets/1e34e088-0e9d-442c-beb7-82c929ada8bd">
